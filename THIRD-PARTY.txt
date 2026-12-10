@@ -1,0 +1,15 @@
+HiddenCut 0.9.7 · HiddenMedia
+
+Собственные компоненты HiddenCut распространяются на условиях LICENSE.txt.
+Условия сторонних компонентов не ограничиваются лицензией HiddenCut.
+
+На втором этапе установщик скачивает отдельные компоненты из официальных
+источников и проверяет SHA-256:
+• FFmpeg: https://ffmpeg.org/download.html
+• OpenCV Python 4.14.0.94: https://pypi.org/project/opencv-python/4.14.0.94/
+• NVIDIA cuBLAS 12.9.2.10, NVRTC 12.9.86, CUDA Runtime 12.9.79:
+  https://docs.nvidia.com/cuda/archive/12.9.1/eula/index.html
+
+Лицензии и сведения об источниках компонентов находятся в каталоге licenses.
+Условия ранее опубликованных версий HiddenCut остаются прежними.
+
